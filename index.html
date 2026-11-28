@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1 id="Welcome">Welcome</h1>
+    </header>
+    <hr>
+    <div id="Time">
+    <h1 id="Myh1"></h1>
+    <h1 id="Myh12"></h1>
+    </div>
+    <hr>
+    <div id="Calculator">
+        <input id="Display" readonly></input>
+        <div id="touch">
+            <button onclick="AppendToDisplay('+')">+</button>
+            <button onclick="AppendToDisplay('7')">7</button>
+            <button onclick="AppendToDisplay('8')">8</button>
+            <button onclick="AppendToDisplay('9')">9</button>
+            <button onclick="AppendToDisplay('-')">-</button>
+            <button onclick="AppendToDisplay('4')">4</button>
+            <button onclick="AppendToDisplay('5')">5</button>
+            <button onclick="AppendToDisplay('6')">6</button>
+            <button onclick="AppendToDisplay('*')">*</button>
+            <button onclick="AppendToDisplay('1')">1</button>
+            <button onclick="AppendToDisplay('2')">2</button>
+            <button onclick="AppendToDisplay('3')">3</button>
+            <button onclick="AppendToDisplay('/')">/</button>
+            <button onclick="AppendToDisplay('0')">0</button>
+            <button onclick="Calculate()">=</button>
+            <button onclick="ClearDisplay()">C</button>
+            <button onclick="AppendToDisplay('.')">.</button>
+        </div>
+    </div>
+    <br>
+    <hr>
+    <div id="Stopwatch">
+        <h1 id="StopwatchTitle">Hronometrs</h1>
+        <pre id="P">00:00:00,00</pre>
+        <div id="btnsStopwatch">
+            <button id="start" onclick="Start()">Start</button>
+            <button id="stop" onclick="Stop()">Stop</button>
+            <button id="reset"onclick="Reset()">Reset</button>
+        </div>
+    </div>
+    <hr>
+    <div id="Tempeture">
+        <h1>Temperatūras pārvēršana</h1>
+        <span id="CF">C➡F</span>
+        <input id="C" type="radio" name="T"><br>
+        <span id="FC">F➡C</span>
+        <input id="F" type="radio" name="T"><br>
+        <label>Temperatūra:</label>
+        <input type="text" id="Temp">
+        <p id="MyP"></p>
+        <button onclick="Convert()" id="Convert">Pārvērst</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+#Myh1{
+    background-color:rgb(255, 0, 0);
+    font-family:monospace;
+}
+#Myh12{
+    background-color:rgb(0,255,255);
+    font-family:monospace;
+}
+#touch button{
+    width:60px;
+    height:60px;
+    border-radius:30px;
+    background-color:rgb(255, 0, 0);
+    color:white;
+    font-size:2.5rem;
+    cursor:pointer;
+}
+#touch button:hover{
+    background-color:rgb(0, 255, 255);
+    color:rgb(0,0,0);
+}
+#touch button:active{
+    background-color:rgb(128,255,255);
+    color:rgb(128,128,128);
+}
+#touch{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+#Display{
+    background-color:rgb(98, 98, 98);
+    width:250px;
+    height:50px;
+    border-radius:10px;
+    font-size:3em;
+    max-width:250px;
+    text-align:left;
+    color:white;
+    background-color:rgb(65,65,65);
+}
+#Calculator{
+    border: solid;
+    background-color:rgb(65,65,65);
+    max-width:250px;
+    border-radius:25px;
+}
+#btnsStopwatch button{
+    width:150px;
+    height:30px;
+    border-radius:15px;
+    border:solid;
+}
+#btnsStopwatch button:hover{
+    width:165px;
+    height:33px;
+    border-radius:15px;
+    border:solid;
+}
+#start{
+    background-color:rgb(0, 255, 0);
+}
+#stop{
+    background-color:rgb(255,0,0);
+}
+#reset{
+    background-color:rgb(0,0,255);
+}
+#start:hover{
+    background-color:hsl(120, 100%, 30%);
+}
+#stop:hover{
+    background-color:hsl(0, 100%, 30%);
+}
+#reset:hover{
+    background-color:hsl(240, 100%, 30%);
+}
+#P{
+    font-size:2.5rem;
+    font-family:monospace
+}
+#StopwatchTitle{
+    font-family:Arial
+}
+#Convert{
+    background-color:red;
+    width:150px;
+    height:50px;
+    border-radius:25px;
+    font-size:2rem;
+    font-weight:bold;
+    font-family:Arial;
+}
+#CF{
+    background-color:tomato;
+}
+#FC{
+    background-color:cyan;
+}
+#Welcome{
+    font-size:4rem;
+}
